@@ -1,3 +1,10 @@
+## [1.1.3](https://github.com/ionic-team/cordova-outsystems-file-viewer/compare/1.1.2...1.1.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **android:** bump ionfileviewer-android to 2.0.0 ([#17](https://github.com/ionic-team/cordova-outsystems-file-viewer/issues/17)) ([5749c1a](https://github.com/ionic-team/cordova-outsystems-file-viewer/commit/5749c1ad2384f321f8b03c7dd299e7f88200e6f8))
+
 ## [1.1.2](https://github.com/ionic-team/cordova-outsystems-file-viewer/compare/1.1.1...1.1.2) (2026-09-18)
 
 
